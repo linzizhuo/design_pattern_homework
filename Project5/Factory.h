@@ -17,14 +17,8 @@ public:
 /**
  * @param string
  */
-  std::shared_ptr<Fruit> CreateFruit(const std::string& name)
-  {
-    if (name == "Apple")
-      return std::make_shared<Apple>();
-    else if (name == "Banana");
-      return std::make_shared<Banana>();
-    return nullptr;
-  }
+  virtual std::shared_ptr<Fruit> CreateFruit() = 0;
+
 };
 
 #endif //_FACTORY_H

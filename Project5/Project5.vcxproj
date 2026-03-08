@@ -127,7 +127,9 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Apple.h" />
+    <ClInclude Include="AppleFactory.h" />
     <ClInclude Include="Banana.h" />
+    <ClInclude Include="BananaFactory.h" />
     <ClInclude Include="Factory.h" />
     <ClInclude Include="Fruit.h" />
   </ItemGroup>
