@@ -1,11 +1,15 @@
 #include <iostream>
-#include "Factory.h"
 using namespace std;
-
+#include"Waiter.h"
+#include"MealBuilderA.h"
+#include"MealBuilderB.h"
 int main() {
-  Factory fa;
+  auto x = make_shared<MealBuilderB>();
+  Waiter y;
+  y.setMealBulider(x);
+  auto z = y.construct();
 
-  auto x = fa.CreateFruit("Apple");
-  x->eat();
+  cout << z.getDrink() << ' ' << z.getFood() << endl;
+
   return 0;
 }

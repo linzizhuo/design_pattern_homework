@@ -126,10 +126,11 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Apple.h" />
-    <ClInclude Include="Banana.h" />
-    <ClInclude Include="Factory.h" />
-    <ClInclude Include="Fruit.h" />
+    <ClInclude Include="Meal.h" />
+    <ClInclude Include="MealBuilder.h" />
+    <ClInclude Include="MealBuilderA.h" />
+    <ClInclude Include="MealBuilderB.h" />
+    <ClInclude Include="Waiter.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
