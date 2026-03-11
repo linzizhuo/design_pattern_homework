@@ -1,23 +1,52 @@
-# 原型模式
+# 单例模式
 
-在面向对象系统中，使用原型模式来复制一个对象自身，从而克隆出多个与原型对象一模一样的对象。
+限制对象只能在系统中出现一个
 
-（脱离工厂去对对象进行赋值）
+比如：日志记录器。
 
-举例：C++中的`make_shared<T>`方法相当于工厂，而`shared`对象直接复制的操作相当于克隆，这是对原型模式的运用。C++的拷贝构造和赋值语句就是对原型模式的运用。
+具体操作为私有化构造方法。
 
-在软件系统中，有些对象的**创建**过程较为复杂，而且有时候需要频繁创建，原型模式通过给出一个原型对象来指明所要创建的对象的类型，然后用复制这个原型对象的方法创建出更多同类型的对象，这就是原型模式的意图所在。
+```c++
+/**
+ * Project Untitled
+ */
 
-![image-20260311141234291](./images/image-20260311141234291.png)
 
-## 浅克隆和深克隆（浅拷贝和深拷贝）
+#ifndef _PROTOTYPEMANAGER_H
+#define _PROTOTYPEMANAGER_H
+#include"Prototype.h"
+#include<string>
+#include<unordered_map>
+#include<memory>
+using namespace std;
+class PrototypeManager {
+private:
+  PrototypeManager(){}
+public: 
+  static PrototypeManager& getPrototypeManager()
+  {
+    static PrototypeManager instance;
+    return instance;
+  }
+/**
+ * @param string key
+ * @param Prototype prototype
+ */
+  void add(string key, shared_ptr<Prototype> p)
+  {
+    prototypeTable[key] = p;
+  }
+/**
+ * @param string key
+ */
+  shared_ptr<Prototype> get(string key)
+  {
+    return prototypeTable[key];
+  }
+private: 
+    std::unordered_map<string, shared_ptr<Prototype>> prototypeTable;
+};
 
-![image-20260311140429700](./images/image-20260311140429700.png)
+#endif //_PROTOTYPEMANAGER_H
+```
 
-总的来说，浅拷贝是共享属性，而深拷贝是独占属性。
-
-# 原型模式管理器
-
-![image-20260311143557447](./images/image-20260311143557447.png)
-
-类似于连接池，可以从管理器中直接获得原型

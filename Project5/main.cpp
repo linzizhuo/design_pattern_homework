@@ -2,9 +2,8 @@
 using namespace std;
 #include"process.h"
 #include"ConcretePrototypeA.h"
+#include"PrototypeManager.h"
 int main() {
-  ConcretePrototypeA a;
-  auto p = a.clone();
-  cout << p->name << endl;
+  auto p = PrototypeManager::getPrototypeManager();
   return 0;
 }
