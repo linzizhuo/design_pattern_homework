@@ -35,7 +35,7 @@ public:
     return prototypeTable[key];
   }
 private: 
-    static std::unordered_map<string, shared_ptr<Prototype>> prototypeTable;
+    std::unordered_map<string, shared_ptr<Prototype>> prototypeTable;
 };
 
 #endif //_PROTOTYPEMANAGER_H
