@@ -1,9 +1,12 @@
 #include <iostream>
 using namespace std;
-#include"OldJuicer.h"
-#include"AdapterPort.h"
+#include"Pen.h"
+#include "SmallPen.h"
+#include"Red.h"
 int main() {
-  auto nj = AdapterPort();
-  cout<<nj.newPort("苹果", "番茄");
+  std::shared_ptr<Pen> p = std::make_shared<SmallPen>();
+  auto c = std::make_shared<Red>();
+  p->setColor(c);
+  p->draw("不知道");
   return 0;
 }

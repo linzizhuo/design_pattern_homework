@@ -126,9 +126,10 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="AdapterPort.h" />
-    <ClInclude Include="NewJuicer.h" />
-    <ClInclude Include="OldJuicer.h" />
+    <ClInclude Include="Color.h" />
+    <ClInclude Include="Pen.h" />
+    <ClInclude Include="Red.h" />
+    <ClInclude Include="SmallPen.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
