@@ -125,6 +125,12 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BirthdayCake.h" />
+    <ClInclude Include="Cake.h" />
+    <ClInclude Include="Decorating.h" />
+    <ClInclude Include="Fruit.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
