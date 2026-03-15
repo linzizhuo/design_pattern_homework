@@ -20,16 +20,19 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Apple.h">
+    <ClInclude Include="Light.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Banana.h">
+    <ClInclude Include="Television.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Factory.h">
+    <ClInclude Include="AirConditioner.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Fruit.h">
+    <ClInclude Include="Fan.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneralSwitchFacade.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
