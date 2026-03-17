@@ -124,6 +124,13 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="OnePiece.cpp" />
+    <ClCompile Include="PieceFactory.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="APiece.h" />
+    <ClInclude Include="OnePiece.h" />
+    <ClInclude Include="PieceFactory.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
