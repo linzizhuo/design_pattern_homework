@@ -123,7 +123,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="CLocalPicShow.cpp" />
+    <ClCompile Include="CRemoPic.cpp" />
+    <ClCompile Include="IShowPic.cpp" />
     <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CLocalPicShow.h" />
+    <ClInclude Include="CRemoPic.h" />
+    <ClInclude Include="IShowPic.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

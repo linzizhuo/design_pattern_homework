@@ -18,18 +18,24 @@
     <ClCompile Include="main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="IShowPic.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CRemoPic.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CLocalPicShow.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Apple.h">
+    <ClInclude Include="IShowPic.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Banana.h">
+    <ClInclude Include="CRemoPic.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Factory.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Fruit.h">
+    <ClInclude Include="CLocalPicShow.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,0 +1,1 @@
+#include "CLocalPicShow.h"
