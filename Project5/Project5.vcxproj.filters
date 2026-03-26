@@ -18,18 +18,12 @@
     <ClCompile Include="main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="FruitSort.h">
+      <Filter>头文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Apple.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Banana.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Factory.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Fruit.h">
+    <ClInclude Include="BitFruitSort.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
